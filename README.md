@@ -76,6 +76,29 @@ Currently working with **Python and JavaScript** to develop **full-stack applica
 
 ---
 
+## 📜 Certifications & Workshops
+
+### Certifications
+- **Salesforce Platform Developer** — NASSCOM (Gold Category, 93%, Dec 2026)
+- **Python Full Stack Development Internship (8 weeks)** — DevSprint Services Pvt. Ltd. & AICTE (May–Jul 2026)
+- **Internship Excellence Award Winner** — DevSprint Services Pvt. Ltd. (Jun 2026)
+- **Introduction to Industry 4.0 and Industrial Internet of Things** — NPTEL (12-week course, 68%, Jul–Oct 2026)
+- **Diploma in Computer Applications (DCA)** — Pace Computer Education (Grade A, Oct 2025)
+- **Gemini Student Certificate** & **Gemini Educator Certificate** — Google (Jul 2026)
+- **Claude 101** — Certificate of Completion (Oct 2026)
+
+### Workshops, Hackathons & Events
+- **2-Day DevOps Workshop** — DevSprint Services Pvt. Ltd. (Oct 2026)
+- **Python with AI Workshop** — DevSprint Services Pvt. Ltd. (Nov 2026)
+- **2-Day Generative AI & AI Agents Workshop** — DevSprint Services Pvt. Ltd. (Sep 2026)
+- **Women Who Master Hackathon** — Logitech & Aspire For Her
+- **Google Gemini's Fund My Crazy: Grand Ideation Night** — CampusCrew (Sep 2026)
+- **IBM Z Skills Fest** — Certificate of Attendance
+- **National Data Science Olympiad** — SRMIST Pinnacle Excellence Conclave 2026
+- **QuizOff 2026: India's Biggest AI Quiz** — CampusCrew / Unstop (Jul 2026)
+
+---
+
 ## 🎯 <img src="https://media.giphy.com/media/iY8CRY7till6niYEyn/giphy.gif" width="30px"> Featured Projects
 
 <div align="center">
