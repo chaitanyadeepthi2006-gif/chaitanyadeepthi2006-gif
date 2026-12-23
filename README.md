@@ -84,7 +84,7 @@ Currently working with **Python and JavaScript** to develop **full-stack applica
 ```
 Tech: Salesforce | Lightning Web Components (LWC) | Automation
 ```
-[View Repository](https://github.com/chaitanyadeepthi2006-gif/buzzboard--social-me_6b1f7da480958bd128255792_1797419179)
+[View Repository](https://github.com/chaitanyadeepthi2006-gif/buzzboard-social-media-hub)
 
 ---
 
