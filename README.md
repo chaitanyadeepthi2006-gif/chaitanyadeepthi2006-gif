@@ -80,40 +80,36 @@ Currently working with **Python and JavaScript** to develop **full-stack applica
 
 <div align="center">
 
-### 🎮 **Python Quiz Application**
-**Interactive Quiz Platform with Python**
+### **BuzzBoard – Social Media Campaign Planner & Approval Hub**
 ```
-🎯 Features: Multiple-choice questions | Score tracking | User-friendly UI
-🛠️ Tech: Python | GUI Library
-⭐ Status: Completed
+Tech: Salesforce | Lightning Web Components (LWC) | Automation
 ```
-![Python](https://img.shields.io/badge/Built%20with-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)
+[View Repository](https://github.com/chaitanyadeepthi2006-gif/buzzboard--social-me_6b1f7da480958bd128255792_1797419179)
 
 ---
 
-### 🌐 **Portfolio Website**
-**Responsive Personal Portfolio Showcase**
+### **Online Quiz Application using Django**
 ```
-🎨 Features: Project showcase | Skills display | Contact form | Responsive
-🛠️ Tech: HTML | CSS | JavaScript
-⭐ Status: Completed & Live
+Tech: Python | Django | Web Development
 ```
-![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+[View Repository](https://github.com/chaitanyadeepthi2006-gif/Online-Quiz-using-Django)
 
 ---
 
-### 🛠️ **Mini Python Project**
-**Practical Python Implementation**
+### **Portfolio Website**
 ```
-🚀 Features: Core concepts | Problem-solving | Clean code
-🛠️ Tech: Python | Data Structures
-⭐ Status: Completed
+Tech: HTML | CSS | Bootstrap | JavaScript
+Status: Completed
 ```
-![Python](https://img.shields.io/badge/Built%20with-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=flat-square)
+[View Repository](https://github.com/chaitanyadeepthi2006-gif/My-Portfolio)
+
+---
+
+### **Python Quiz Application (Mini Project)**
+```
+Tech: Python | CLI | OOP
+```
+[View Repository](https://github.com/chaitanyadeepthi2006-gif/Mini-Python-Project)
 
 </div>
 
