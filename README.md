@@ -28,6 +28,7 @@ Annamacharya Institute of Technology and Sciences, Rajampet · India
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
+| [ShopEase](https://github.com/chaitanyadeepthi2006-gif/ShopEase) | Node.js, Express 5, MongoDB, Mongoose 9, JWT, bcryptjs, HTML5, Vanilla JavaScript, Bootstrap 5 | Full-stack e-commerce platform |
 | [BuzzBoard](https://github.com/chaitanyadeepthi2006-gif/buzzboard-social-media-hub) | Salesforce, LWC, Automation | Social Media Campaign Planner & Approval Hub |
 | [Online Quiz Application](https://github.com/chaitanyadeepthi2006-gif/Online-Quiz-using-Django) | Python, Django, Web Development | Web-based online quiz application built with Django |
 | [Portfolio Website](https://github.com/chaitanyadeepthi2006-gif/My-Portfolio) | HTML, CSS, Bootstrap, JavaScript | Personal portfolio website |
